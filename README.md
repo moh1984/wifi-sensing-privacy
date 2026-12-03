@@ -47,7 +47,7 @@ Python ≥ 3.10, with `pip install -r requirements.txt`. A GPU is not needed. Th
 ## Reproducing
 
 ```bash
-# clone or download this repository, then:
+git clone https://github.com/moh1984/wifi-sensing-privacy.git
 cd wifi-sensing-privacy
 pip install -r requirements.txt
 bash scripts/run_all.sh          # downloads WiAR, runs everything; about 1–1.5 h per seed for the main configurations on 2 cores
