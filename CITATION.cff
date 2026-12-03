@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "Identity Leakage in Wi-Fi Sensing Under Adaptive Attackers: code and results"
+authors:
+  - family-names: Baklizi
+    given-names: Mahmoud
+    affiliation: University of Petra
+    email: mbaklizi@uop.edu.jo
+  - family-names: Alkhazaleh
+    given-names: Mohammad
+    affiliation: Isra University
+  - family-names: Alzghoul
+    given-names: Musab
+    affiliation: Isra University
+  - family-names: Al Sardy
+    given-names: Loui
+    affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg
+license: MIT
+date-released: 2026-11-17
+preferred-citation:
+  type: article
+  title: "Identity Leakage in Wi-Fi Sensing Under Adaptive Attackers: An Offline Evaluation of Channel Obfuscation, Keyed Spatial Mixing, and Purpose-Limited Representations"
+  authors:
+    - family-names: Baklizi
+      given-names: Mahmoud
+    - family-names: Alkhazaleh
+      given-names: Mohammad
+    - family-names: Alzghoul
+      given-names: Musab
+    - family-names: Al Sardy
+      given-names: Loui
+  year: 2026
+  status: submitted
