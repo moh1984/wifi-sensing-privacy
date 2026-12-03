@@ -1,0 +1,5 @@
+v2 speed per sample 0.04067395925521851
+v1_scalar_chaff {'comm': 9.217, 'rf_id': 0.968, 'bfid_id': 0.81, 'rf_act': 0.772}
+v2_U_only {'comm': -0.625, 'rf_id': 0.796, 'bfid_id': 0.161, 'rf_act': 0.35}
+v2_U+g(0.5) {'comm': 15.487, 'rf_id': 0.483, 'bfid_id': 0.157, 'rf_act': 0.084}
+v2_U+g(0.8) {'comm': 31.03, 'rf_id': 0.404, 'bfid_id': 0.144, 'rf_act': 0.063}

@@ -1,0 +1,4 @@
+v2 speed per sample 0.03717838525772095
+E_static_g0.5 {'comm': 9.537, 'rf_id': 0.576, 'rf_act': 0.095}
+F_g0.5_fine {'comm': 17.4, 'rf_id': 0.429, 'rf_act': 0.096}
+G_g0.3_fine {'comm': 6.546, 'rf_id': 0.537, 'rf_act': 0.112}

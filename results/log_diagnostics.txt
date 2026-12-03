@@ -1,0 +1,12 @@
+0 {'clean_id': (98.64, 98.72, 98.75), 'clean_act': (91.19, 91.19, 91.17), 'static_profile_id': (98.48, 98.58, 98.58), 'dynamics_only_id': (96.72, 96.53, 96.75), 'clean_id_dedup': (98.96, 99.03, 99.06), 'keycloak_adaptive_id': (56.45, 53.6, 53.02), 'keycloak_adaptive_act': (11.53, 11.53, 10.7)}
+1 {'clean_id': (98.96, 99.06, 99.06), 'clean_act': (90.71, 90.71, 90.71), 'static_profile_id': (98.56, 98.68, 98.7), 'dynamics_only_id': (96.96, 97.19, 97.22), 'clean_id_dedup': (98.96, 99.06, 99.06), 'keycloak_adaptive_id': (54.12, 50.86, 50.99), 'keycloak_adaptive_act': (12.49, 12.49, 11.54)}
+2 {'clean_id': (98.96, 99.03, 99.05), 'clean_act': (91.03, 91.03, 91.04), 'static_profile_id': (98.96, 99.06, 98.99), 'dynamics_only_id': (96.56, 96.74, 96.75), 'clean_id_dedup': (98.96, 99.03, 99.05), 'keycloak_adaptive_id': (54.44, 50.86, 50.93), 'keycloak_adaptive_act': (12.33, 12.33, 11.49)}
+3 {'clean_id': (98.88, 98.92, 98.96), 'clean_act': (91.75, 91.75, 91.75), 'static_profile_id': (98.72, 98.72, 98.77), 'dynamics_only_id': (96.56, 96.5, 96.69), 'clean_id_dedup': (99.04, 99.06, 99.1), 'keycloak_adaptive_id': (54.6, 51.66, 51.89), 'keycloak_adaptive_act': (10.41, 10.41, 9.79)}
+4 {'clean_id': (98.64, 98.75, 98.75), 'clean_act': (90.79, 90.79, 90.78), 'static_profile_id': (98.64, 98.75, 98.77), 'dynamics_only_id': (96.72, 96.7, 96.86), 'clean_id_dedup': (98.64, 98.75, 98.77), 'keycloak_adaptive_id': (53.96, 50.9, 50.43), 'keycloak_adaptive_act': (12.81, 12.81, 12.18)}
+{'train1-8_test9-16': 78.56, 'train9-16_test1-8': 79.91, 'static_profile_train1-8_test9-16': 74.23}
+{'correct': 152, 'n': 1249, 'acc': 0.12169735788630905, 'p_vs_uniform': np.float64(8.007565003888067e-15), 'p_vs_majority': np.float64(2.0652468227474775e-14)}
+{'correct': 183, 'n': 1249, 'acc': 0.1465172137710168, 'p_vs_uniform': np.float64(2.9579563248993765e-26), 'p_vs_majority': np.float64(1.128344860404342e-25)}
+{'correct': 184, 'n': 1249, 'acc': 0.14731785428342675, 'p_vs_uniform': np.float64(1.13798677377855e-26), 'p_vs_majority': np.float64(4.396273827377569e-26)}
+{'correct': 167, 'n': 1249, 'acc': 0.13370696557245795, 'p_vs_uniform': np.float64(5.325098936981291e-20), 'p_vs_majority': np.float64(1.6592851168929089e-19)}
+{'correct': 164, 'n': 1249, 'acc': 0.1313050440352282, 'p_vs_uniform': np.float64(6.5553067072003245e-19), 'p_vs_majority': np.float64(1.9667050316931374e-18)}
+EXIT 0

@@ -1,0 +1,8 @@
+adaptive_id {'WiWho-RF': 0.5460368294635709, 'LSTM': 0.6180944755804644, 'CNN': 0.7814251401120896, 'BFId': 0.16813450760608487, 'Ratio-CNN': 0.3066453162530024}
+adaptive_act {'WiWho-RF': 0.10408326661329063, 'CNN': 0.13370696557245795, 'BFId': 0.06084867894315452}
+PL 0.0 0.0 0.8262610088070457 0.8062449959967974
+/usr/local/lib/python3.13/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (600) reached and the optimization hasn't converged yet.
+  warnings.warn(
+PL 1.0 0.3 0.7614091273018415 0.27301841473178545
+PL 3.0 0.5 0.6437149719775821 0.18494795836669337
+done keycloak 1287.7339754104614
