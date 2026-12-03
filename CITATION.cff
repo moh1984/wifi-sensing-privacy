@@ -16,6 +16,8 @@ authors:
     given-names: Loui
     affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg
 license: MIT
+repository-code: "https://github.com/moh1984/wifi-sensing-privacy"
+url: "https://github.com/moh1984/wifi-sensing-privacy"
 date-released: 2026-11-17
 preferred-citation:
   type: article
